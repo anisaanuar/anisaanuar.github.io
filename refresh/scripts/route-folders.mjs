@@ -1,5 +1,5 @@
 // GitHub Pages only has one 404 page, for the whole site, so a visit straight to a page of this site (such as
-// /portfolio2021/refresh/about) would not reach it. After the build, give each page its own folder with a copy of the app's
+// /portfolio2021-refresh/about) would not reach it. After the build, give each page its own folder with a copy of the app's
 // index.html in it, and the app's router takes over from there.
 import fs from 'node:fs';
 import path from 'node:path';

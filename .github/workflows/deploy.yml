@@ -33,16 +33,14 @@ jobs:
       # GitHub Pages has no "send every path to index.html" rule (Netlify's netlify.toml has one), so a direct visit to
       # a page like /projects falls back to 404.html; giving it the app's own page lets the router take over.
       - run: cp dist/index.html dist/404.html
-      # The 2021 portfolio rebuilt in React (the refresh/ folder) is served from a folder of this site:
-      # https://anisaanuar.github.io/portfolio2021/refresh/ (the 2021 originals stay at /portfolio2021/, and this goes under
-      # them). Its folder is set in refresh/vite.config.js (base) and here.
+      # The 2021 portfolio rebuilt in React (the refresh/ folder) is served from its own folder of this site:
+      # https://anisaanuar.github.io/portfolio2021-refresh/ (the 2021 originals stay at /portfolio2021/). Its folder is set in
+      # refresh/vite.config.js (base) and here.
       - run: npm ci
         working-directory: refresh
       - run: npm run build
         working-directory: refresh
-      - run: |
-          mkdir -p dist/portfolio2021
-          cp -R refresh/dist dist/portfolio2021/refresh
+      - run: cp -R refresh/dist dist/portfolio2021-refresh
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

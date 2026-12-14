@@ -1,14 +1,14 @@
-# The 2021 portfolio, rebuilt in React (served at /portfolio2021/refresh/)
+# The 2021 portfolio, rebuilt in React (served at /portfolio2021-refresh/)
 
-This folder is a second site inside the main repo: its own `package.json` and Vite build, deployed under the main site at
-https://anisaanuar.github.io/portfolio2021/refresh/ (see `.github/workflows/deploy.yml`, and `base` in `vite.config.js`).
+This folder is a second site inside the main repo: its own `package.json` and Vite build, deployed as its own folder of the main site at
+https://anisaanuar.github.io/portfolio2021-refresh/ (see `.github/workflows/deploy.yml`, and `base` in `vite.config.js`).
 It uses the main site's pictures, projects and the 2021 originals by their site-root paths (`/images/...`, `/projects/...`,
 `/portfolio2021/...`); the dev server hands those files out from `../public`. Its own files are just `public/favicon.svg` and
 `public/images/resume-preview.jpg`. Each page gets its own folder in the build (`scripts/route-folders.mjs`) because GitHub Pages
 has a single 404 page.
 
 ```
-cd refresh && npm ci && npm run dev    # http://localhost:5173/portfolio2021/refresh/
+cd refresh && npm ci && npm run dev    # http://localhost:5173/portfolio2021-refresh/
 ```
 
 ---
@@ -23,7 +23,7 @@ a wide desktop. Content from the later "stage" iteration (About Me copy, Work Ex
 Work, Guest Appearances) was brought in. The 2021 originals are kept as static pages in `public/portfolio2021`, and the
 projects without a React page yet link to them.
 
-Deployed to GitHub Pages under https://anisaanuar.github.io/portfolio2021/refresh/ by the repo's workflow on every push to
+Deployed to GitHub Pages under https://anisaanuar.github.io/portfolio2021-refresh/ by the repo's workflow on every push to
 `master` (Pages source is "GitHub Actions"). The root of the site is still the earlier scroll-"stage" site (the code one level
 up); the 2021 originals stay at /portfolio2021/. The old static HTML site is tagged `old-site`.
 

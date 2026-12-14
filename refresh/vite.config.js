@@ -4,9 +4,9 @@ import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
-// This site is served from a folder of the main site: https://anisaanuar.github.io/portfolio2021/refresh/ (the workflow
-// copies this build to dist/portfolio2021/refresh). Change the folder here and in .github/workflows/deploy.yml together.
-const BASE = '/portfolio2021/refresh/';
+// This site is served from a folder of the main site: https://anisaanuar.github.io/portfolio2021-refresh/ (the workflow
+// copies this build to dist/portfolio2021-refresh). Change the folder here and in .github/workflows/deploy.yml together.
+const BASE = '/portfolio2021-refresh/';
 
 // The pictures, projects, resume and the 2021 originals are the main site's own files (the public folder one level up),
 // reached with paths that start at the site's root (/images/..., /portfolio2021/...). In production they are really
