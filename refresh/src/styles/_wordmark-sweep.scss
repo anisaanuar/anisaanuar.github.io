@@ -1,0 +1,44 @@
+// The wordmark's one-time sweep animation (a soft shadow that travels along the letters; see AnisaMark.jsx and its `sheen`
+// prop). It is switched off while the look is being worked out: to bring it back, import this file in main.jsx and pass `sheen`
+// to <AnisaMark> in the header or the home page. It uses the old stage site's variables for color, so check them first.
+
+.anisa-mark__shadow {
+  fill: #121426;
+  fill-opacity: 0.42;
+}
+
+.anisa-mark__sweep {
+  // One short stretch of the route, parked just before its start until the animation moves it along.
+  stroke-dasharray: 16 1000;
+  stroke-dashoffset: 16;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  // The shadow deepens and fades softly, and slowly, as it travels (three slow breaths over the length of the sweep).
+  .anisa-mark__shadow {
+    animation: anisa-pulse 2s ease-in-out 0.8s 3 both;
+  }
+
+  .anisa-mark__sweep {
+    animation: anisa-sweep 6s linear 0.8s 1 both;
+  }
+}
+
+@keyframes anisa-pulse {
+  0%,
+  100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes anisa-sweep {
+  from {
+    stroke-dashoffset: 16;
+  }
+  to {
+    stroke-dashoffset: -1000;
+  }
+}

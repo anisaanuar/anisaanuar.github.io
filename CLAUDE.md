@@ -1,4 +1,13 @@
-# Anisa Anuar's portfolio
+# Anisa Anuar's portfolio (the repo has two sites)
+
+- **The main site** (this folder: `src/`, `public/`, `package.json`): the scroll-"stage" portfolio, at https://anisaanuar.github.io.
+- **The 2021 rebuild** (`refresh/`): her 2021 portfolio rebuilt in React with fluid sizing and her newer content, at
+  https://anisaanuar.github.io/portfolio2021/refresh/. It has its own `package.json`, and its own notes in `refresh/README.md`
+  (that is where the "stay close to the 2021 look" guidance and the page-by-page decisions are). The 2021 originals are
+  static pages at `public/portfolio2021/` (served at /portfolio2021/) and stay as they are.
+- `.github/workflows/deploy.yml` builds both and publishes them as one Pages site.
+
+## The main site
 
 React 18 + Vite 5 single-page site (react-router `BrowserRouter`), styled with Sass (`src/theme.scss`), set in Zalando
 Sans. Deployed to GitHub Pages at https://anisaanuar.github.io by `.github/workflows/deploy.yml` on every push to
